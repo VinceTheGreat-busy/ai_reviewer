@@ -8,6 +8,7 @@ import AuthLayout from "./Components/AuthLayout";
 import Login from "./Pages/Auth/Login";
 import Register from "./Pages/Auth/Register";
 import ResetPassword from "./Pages/Auth/ResetPassword";
+import Upload from "./Pages/Upload";
 
 function Pages() {
   return (
@@ -20,6 +21,7 @@ function Pages() {
       <Route element={<ProtectedRoutes />} >
         <Route element={<Layout />} >
           <Route path="/" element={<h1>Hello World</h1>} />
+          <Route path="/upload" element={<Upload />} />
         </Route>
       </Route>
     </Routes>
