@@ -37,17 +37,12 @@ const createLinks = [
     },
     {
         name: "New Deck",
-        path: "/decks/new",
+        path: "/decks/create",
         icon: Plus,
     },
 ];
 
 const secondaryLinks = [
-    {
-        name: "Settings",
-        path: "/settings",
-        icon: Settings,
-    },
     {
         name: "Profile",
         path: "/profile",
